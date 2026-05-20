@@ -81,7 +81,7 @@
 
 # 🌐 Connect With Me
 - 📧 Email: shweta2941@gmail.com
-- 💼 LinkedIn: linkedin.com/in/shwetaa29
+- 💼 LinkedIn: https://www.linkedin.com/in/shweta-sahakari/
 
  ---
 
