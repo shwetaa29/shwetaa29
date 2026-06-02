@@ -13,64 +13,34 @@
    -  Python + SQL based projects
    - Full-stack applications
 - 🎯 Goal: Build real-world projects and grow as a developer
-- 📚 Always trying to improve my coding and problem-solving skills
 - 📍 Based in Goa, India
-- 💼 Open to freelance projects and collaboration opportunities
 
 ---
 
 # 🛠️ Tech Stack
-## 💻 Languages
-- Python
-- Java
-- C
-- JavaScript
-- PHP
-
-## Web Development
+## Frontend Development
 - HTML
 - CSS
-- Laravel
+- JavaScript
+
+## Backend Development
+- Python
 - MySQL
 
 ## Tools & Technologies
 - Git & GitHub
 - VS Code
-- SQL
-- Excel / Data Visualization
 
  ---
 
 # 📌 Current Focus
 - 🔨 Building beginner-to-intermediate projects
-- 💪 Strengthening DSA & problem-solving skills
 - 🤝 Exploring open source opportunities
 - 🗄️ Improving backend and database skills
 - 📊 Learning data analysis and visualization
 - 🐍 Expanding Python projects portfolio
 
 ---
-
-# 🎓 What I'm Learning & Building
-## 🐍 Python Development
-- Data structures and algorithms
-- Data analysis with Pandas & NumPy
-- Web scraping and automation
-- Building backend applications
-
-## 📊 Data Analytics
-- SQL query optimization
-- Data visualization with Power BI
-- Excel advanced functions
-- Database design and management
-
-## 💻 Full-Stack Development
-- Frontend: HTML, CSS, JavaScript, Tailwind
-- Backend: PHP, Laravel, Python
-- Databases: MySQL, SQL
-- RESTful APIs
-
-  ---
 
 # ♟️ Special Projects in Progress
 - Chess Performance Analyzer - Analyzing chess moves and statistics
@@ -84,16 +54,6 @@
 - 💼 LinkedIn: https://www.linkedin.com/in/shweta-sahakari/
 
  ---
-
-# 📝 Fun Facts
-- 🎮 Love working on creative and analytical projects
-- ☕ Powered by coffee and code
-- ♟️ Chess enthusiast (hence the analyzer project!)
-- 🌍 Always eager to learn and collaborate
-- 🚀 Passionate about clean code and best practices
-- 📈 Excited about data-driven decision making
-
----
 
 # 🙌 Let's Collaborate!
 ## I'm always interested in:
