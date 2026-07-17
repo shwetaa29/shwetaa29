@@ -42,26 +42,11 @@
 
 ---
 
-# ♟️ Special Projects in Progress
-- Chess Performance Analyzer - Analyzing chess moves and statistics
-- Python + SQL Projects - Data-driven applications
-- Full-Stack Applications - Combining frontend and backend skills
-
----
-
 # 🌐 Connect With Me
 - 📧 Email: shweta2941@gmail.com
 - 💼 LinkedIn: https://www.linkedin.com/in/shweta-sahakari/
 
  ---
-
-# 🙌 Let's Collaborate!
-## I'm always interested in:
-- 💬 Discussing web development and data challenges
-- 🤝 Collaborating on interesting projects
-- 📚 Learning together about new technologies
-- 🎯 Contributing to open-source projects
-- 📧 Networking with fellow developers
   
 - Feel free to reach out and let's build something amazing together! 🚀
 
